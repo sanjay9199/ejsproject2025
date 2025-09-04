@@ -13,6 +13,7 @@
                 <th>Roll No</th>
                 <th>Name</th>
                 <th>Father Name</th>
+                <th>Mother Name</th>
                 <th>Course</th>
                 <th>Branch</th>
                 <th>Actions</th>
@@ -21,9 +22,11 @@
         <tbody> 
             <% students.forEach((student)=>{%>
                     <tr>
+                         <td><img src="<%= student.studentImage %>" width="50px" height="50px"></img></td>
                         <td><%= student.rollNo %></td>
                         <td><%= student.studentname %></td>
                         <td><%= student.fatherName %></td>
+                        <td><%= student.motherName %></td>
                         <td><%= student.course %></td>
                         <td><%= student.branch %></td>
                         <td>
